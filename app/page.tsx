@@ -1,4 +1,5 @@
 import { LoadingScreen } from "@/components/LoadingScreen";
+import { ScrollFix } from "@/components/ScrollFix";
 import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/Hero";
 import { StatsBar } from "@/components/StatsBar";
@@ -14,6 +15,7 @@ import { ScrollProgress } from "@/components/ScrollProgress";
 export default function Home() {
   return (
     <>
+      <ScrollFix />
       <LoadingScreen />
       <ScrollProgress />
       <Navbar />

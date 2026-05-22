@@ -136,10 +136,9 @@ export function Testimonials() {
       {/* ─── PART 1 — Scroll-revealed quote ────────────────────────── */}
       <section
         id="testimonials"
+        className="md:min-h-screen py-16 md:py-20"
         style={{
-          minHeight: "100vh",
           background: "#f5f0e8",
-          padding: "80px 0",
           overflow: "hidden",
           display: "flex",
           alignItems: "center",
@@ -169,7 +168,7 @@ export function Testimonials() {
           <ScrollRevealText text={REVEAL_TEXT} />
 
           <motion.p
-            className="font-display"
+            className="font-display mt-12 md:mt-20"
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             viewport={{ once: true, margin: "-60px" }}
@@ -179,7 +178,6 @@ export function Testimonials() {
               fontSize: "18px",
               color: "#5a6b5c",
               textAlign: "right",
-              marginTop: "80px",
               fontWeight: 300,
               paddingBottom: "0.2em",
             }}
@@ -191,22 +189,15 @@ export function Testimonials() {
 
       {/* ─── PART 2 — Magazine spread showcase ─────────────────────── */}
       <section
+        className="pt-8 pb-16 md:pt-20 md:pb-[100px]"
         style={{
           background: "linear-gradient(180deg, #f5f0e8 0%, #ede5d5 100%)",
-          padding: "80px 0 100px",
           position: "relative",
           overflow: "hidden",
         }}
       >
         {/* Section header */}
-        <div
-          style={{
-            textAlign: "center",
-            maxWidth: "640px",
-            margin: "0 auto",
-            padding: "0 32px 100px",
-          }}
-        >
+        <div className="text-center mx-auto px-8 pb-16 md:pb-[100px]" style={{ maxWidth: "640px" }}>
           <motion.div
             initial={{ opacity: 0, y: 16 }}
             whileInView={{ opacity: 1, y: 0 }}

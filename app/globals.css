@@ -23,7 +23,29 @@ html,
 body {
   overflow-x: hidden;
   max-width: 100vw;
+}
+
+html {
   scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Stats bar responsive dividers */
+.stats-row-divider {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+@media (min-width: 768px) {
+  .stats-row-divider {
+    border-bottom: none;
+  }
+  .stats-col-divider {
+    border-inline-start: 1px solid rgba(125, 196, 127, 0.12);
+  }
 }
 
 body {

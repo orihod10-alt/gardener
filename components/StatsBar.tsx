@@ -132,20 +132,24 @@ export function StatsBar() {
       />
 
       <div className="max-w-5xl mx-auto" style={{ position: "relative", zIndex: 1 }}>
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-10 md:gap-0">
-          {stats.map((stat, i) => (
-            <div
-              key={stat.label}
-              style={{
-                borderInlineStart:
-                  i > 0 ? "1px solid rgba(125,196,127,0.12)" : "none",
-                paddingInlineStart: i > 0 ? "32px" : "0",
-                paddingInlineEnd: i < stats.length - 1 ? "32px" : "0",
-              }}
-            >
-              <StatNumber stat={stat} index={i} />
-            </div>
-          ))}
+        <div className="grid grid-cols-1 md:grid-cols-4">
+          {stats.map((stat, i) => {
+            const isLast = i === stats.length - 1;
+            return (
+              <div
+                key={stat.label}
+                className={[
+                  "py-7 text-center md:px-8",
+                  !isLast ? "stats-row-divider" : "",
+                  i > 0 ? "stats-col-divider" : "",
+                ]
+                  .filter(Boolean)
+                  .join(" ")}
+              >
+                <StatNumber stat={stat} index={i} />
+              </div>
+            );
+          })}
         </div>
       </div>
 
