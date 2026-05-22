@@ -34,7 +34,7 @@ export function WhyUs() {
       transition={{ duration: 0.9, ease: EASE }}
       style={{
         background: "#0d1f0e",
-        padding: "128px 24px",
+        padding: "80px 24px",
       }}
     >
       <div className="max-w-6xl mx-auto">

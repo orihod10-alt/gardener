@@ -109,7 +109,7 @@ export function StatsBar() {
     <section
       style={{
         background: "#0d1f0e",
-        padding: "56px 24px 72px",
+        padding: "40px 24px 48px",
         position: "relative",
         borderBottom: "1px solid rgba(125,196,127,0.08)",
       }}

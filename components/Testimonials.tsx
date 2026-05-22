@@ -139,7 +139,7 @@ export function Testimonials() {
         style={{
           minHeight: "100vh",
           background: "#f5f0e8",
-          padding: "200px 0",
+          padding: "80px 0",
           overflow: "hidden",
           display: "flex",
           alignItems: "center",
@@ -193,7 +193,7 @@ export function Testimonials() {
       <section
         style={{
           background: "linear-gradient(180deg, #f5f0e8 0%, #ede5d5 100%)",
-          padding: "120px 0 160px",
+          padding: "80px 0 100px",
           position: "relative",
           overflow: "hidden",
         }}

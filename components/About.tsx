@@ -15,7 +15,7 @@ export function About() {
       id="about"
       style={{
         background: "#f5f0e8",
-        padding: "128px 24px",
+        padding: "80px 24px",
         overflow: "hidden",
       }}
     >

@@ -30,7 +30,7 @@ export function CTA() {
       style={{
         position: "relative",
         background: "#0d1f0e",
-        padding: "128px 24px",
+        padding: "80px 24px",
         overflow: "hidden",
       }}
     >

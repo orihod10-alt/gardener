@@ -12,7 +12,15 @@ export function LoadingScreen() {
   const prefersReduced = useReducedMotion();
 
   useEffect(() => {
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, []);
+
+  useEffect(() => {
     if (prefersReduced) {
+      document.body.style.overflow = "";
       setVisible(false);
       return;
     }
@@ -30,7 +38,10 @@ export function LoadingScreen() {
         requestAnimationFrame(tick);
       } else {
         setCount(100);
-        setTimeout(() => setVisible(false), 400);
+        setTimeout(() => {
+          document.body.style.overflow = "";
+          setVisible(false);
+        }, 400);
       }
     };
 

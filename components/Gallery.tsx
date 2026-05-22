@@ -88,7 +88,7 @@ export function Gallery() {
     <section
       ref={ref}
       id="gallery"
-      className="py-32 md:py-44"
+      className="py-20 md:py-28"
       style={{ background: "oklch(94% 0.012 85)" }}
     >
       <div className="max-w-7xl mx-auto px-6 md:px-12">
